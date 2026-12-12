@@ -155,8 +155,8 @@ else was the agent:
    on a real, program-owned IDL account.
 5. **Ground-truth testing** — the tool was validated against programs with
    independently known properties from prior security research (Veilo:
-   PDA authority `cu82g8m9…`, deploy slot 432860998; Maxy: immutable;
-   System program: native), plus 21 unit tests covering base58 vectors,
+   PDA authority `cu82g8m9…`, deploy slot 432860998; Maxy: PDA authority
+   `uzQY6w3C…`; System program: native), plus 21 unit tests covering base58 vectors,
    curve edge cases (identity point, negative zero), derivation vectors,
    scoring, and diff logic.
 6. **Iteration** — public RPC latency from the build environment was high
