@@ -1,0 +1,172 @@
+{
+  "tool": "solana-trust-checker",
+  "version": "1.0.0",
+  "generated_at": "2026-12-12T07:51:37Z",
+  "rpc": "https://solana-rpc.publicnode.com",
+  "programs": {
+    "GYy4kM6GHhpgLCUscuABbzkD2ZbJ2fneYryaZ6Ch7fFU": {
+      "program_id": "GYy4kM6GHhpgLCUscuABbzkD2ZbJ2fneYryaZ6Ch7fFU",
+      "label": "Veilo privacy_pool",
+      "exists": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "owner_kind": "upgradeable_loader",
+      "lamports": 1141440,
+      "space": 36,
+      "programdata_address": "T1arFasFzpCgUxCkzWquUwGKwDwrMgygTW8x6PF2bo3",
+      "deploy_slot": 432860998,
+      "deploy_time": null,
+      "deploy_date": null,
+      "deploy_age_days": 137.92469328703703,
+      "authority": "cu82g8m9evMKYFyedsrfr789bz5kgKpqyssNwKfjayR",
+      "authority_class": "pda",
+      "elf_size": 1808464,
+      "elf_magic_verified": true,
+      "idl_address": "8CX8GAErh34EzgiFSgQoDZ8o3Ewrq3PbRtK1X3YXDE9M",
+      "idl_published": true,
+      "score": 90,
+      "grade": "Excellent",
+      "flags": [
+        {
+          "code": "PDA_AUTHORITY_UNVERIFIED",
+          "points": -10,
+          "message": "Upgrade authority is a PDA (off-curve), which usually means a multisig vault such as Squads controls upgrades. That is much better than a single key, but the address alone does not prove the multisig threshold or members; verify the vault configuration separately."
+        }
+      ],
+      "notes": [
+        "Deploy block time unavailable from RPC; age estimated from slot difference."
+      ]
+    },
+    "97CyZ9qdv7tec4LBM9d459mWLcZDv5CDcEH7Pw15QBHN": {
+      "program_id": "97CyZ9qdv7tec4LBM9d459mWLcZDv5CDcEH7Pw15QBHN",
+      "label": "Maxy settlement program",
+      "exists": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "owner_kind": "upgradeable_loader",
+      "lamports": 833120,
+      "space": 36,
+      "programdata_address": "DQqiESPYXTh6tgXtu5Thqfesfg4fjsXzYt61TzoLRJcT",
+      "deploy_slot": 452531334,
+      "deploy_time": null,
+      "deploy_date": null,
+      "deploy_age_days": 81.00821180555556,
+      "authority": "uzQY6w3CUEbRtZaaCUqMRMExAGmg5qL6L15nzC4JUNR",
+      "authority_class": "pda",
+      "elf_size": 1548784,
+      "elf_magic_verified": true,
+      "idl_address": "48VGVf4hMWDqW4ePH5urrAKkjJXockNgb4x7r9rjzwU3",
+      "idl_published": false,
+      "score": 80,
+      "grade": "Good",
+      "flags": [
+        {
+          "code": "PDA_AUTHORITY_UNVERIFIED",
+          "points": -10,
+          "message": "Upgrade authority is a PDA (off-curve), which usually means a multisig vault such as Squads controls upgrades. That is much better than a single key, but the address alone does not prove the multisig threshold or members; verify the vault configuration separately."
+        },
+        {
+          "code": "NO_IDL_PUBLISHED",
+          "points": -10,
+          "message": "No Anchor IDL is published on-chain, so users cannot easily verify the program's interface. (Only applies to Anchor programs; a non-Anchor program would also show this.)"
+        }
+      ],
+      "notes": [
+        "Deploy block time unavailable from RPC; age estimated from slot difference."
+      ]
+    },
+    "11111111111111111111111111111111": {
+      "program_id": "11111111111111111111111111111111",
+      "label": "System program",
+      "exists": true,
+      "executable": true,
+      "owner": "NativeLoader1111111111111111111111111111111",
+      "owner_kind": "native",
+      "lamports": 1,
+      "space": 21,
+      "programdata_address": null,
+      "deploy_slot": null,
+      "deploy_time": null,
+      "deploy_date": null,
+      "deploy_age_days": null,
+      "authority": null,
+      "authority_class": "n/a",
+      "elf_size": null,
+      "elf_magic_verified": null,
+      "idl_address": null,
+      "idl_published": null,
+      "score": 100,
+      "grade": "Excellent",
+      "flags": [],
+      "notes": [
+        "Native (built-in) program. It is part of the validator itself and cannot be upgraded by any key."
+      ]
+    },
+    "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA": {
+      "program_id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "label": "SPL Token program",
+      "exists": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "owner_kind": "upgradeable_loader",
+      "lamports": 271230698,
+      "space": 36,
+      "programdata_address": "3gvYRKWyXRR9xKWe1ZjPhLY5ZJRN7KDB4rFZFGoJfFk2",
+      "deploy_slot": 419472000,
+      "deploy_time": null,
+      "deploy_date": null,
+      "deploy_age_days": 176.66600694444443,
+      "authority": null,
+      "authority_class": "none",
+      "elf_size": 108600,
+      "elf_magic_verified": true,
+      "idl_address": "4nmzuuebvZ9EVghi2khvz9SyxUNvuXXdAzWtG5N7avYf",
+      "idl_published": false,
+      "score": 100,
+      "grade": "Excellent",
+      "flags": [],
+      "notes": [
+        "Deploy block time unavailable from RPC; age estimated from slot difference.",
+        "Upgrade authority has been renounced. The program is immutable: nobody can change this code, ever."
+      ]
+    },
+    "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4": {
+      "program_id": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+      "label": "Jupiter v6",
+      "exists": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "owner_kind": "upgradeable_loader",
+      "lamports": 7039267256,
+      "space": 36,
+      "programdata_address": "4Ec7ZxZS6Sbdg5UGSLHbAnM7GQHp2eFd4KYWRexAipQT",
+      "deploy_slot": 479821452,
+      "deploy_time": null,
+      "deploy_date": null,
+      "deploy_age_days": 2.04375,
+      "authority": "CvQZZ23qYDWF2RUpxYJ8y9K4skmuvYEEjH7fK58jtipQ",
+      "authority_class": "pda",
+      "elf_size": 2892224,
+      "elf_magic_verified": true,
+      "idl_address": "C88XWfp26heEmDkmfSzeXP7Fd7GQJ2j9dDTUsyiZbUTa",
+      "idl_published": true,
+      "score": 75,
+      "grade": "Good",
+      "flags": [
+        {
+          "code": "PDA_AUTHORITY_UNVERIFIED",
+          "points": -10,
+          "message": "Upgrade authority is a PDA (off-curve), which usually means a multisig vault such as Squads controls upgrades. That is much better than a single key, but the address alone does not prove the multisig threshold or members; verify the vault configuration separately."
+        },
+        {
+          "code": "VERY_RECENT_DEPLOY",
+          "points": -15,
+          "message": "Deployed 2.0 days ago. Brand-new code has had little time to be tested in production."
+        }
+      ],
+      "notes": [
+        "Deploy block time unavailable from RPC; age estimated from slot difference."
+      ]
+    }
+  }
+}

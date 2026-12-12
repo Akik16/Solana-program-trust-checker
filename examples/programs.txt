@@ -1,0 +1,7 @@
+# Example program set: two programs from the author's bug-bounty research
+# (Veilo, Maxy) plus three well-known reference programs.
+GYy4kM6GHhpgLCUscuABbzkD2ZbJ2fneYryaZ6Ch7fFU,Veilo privacy_pool
+97CyZ9qdv7tec4LBM9d459mWLcZDv5CDcEH7Pw15QBHN,Maxy settlement program
+11111111111111111111111111111111,System program
+TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA,SPL Token program
+JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4,Jupiter v6
